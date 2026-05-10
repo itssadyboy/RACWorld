@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="R.A.C. World & Care - Premier HVAC and Air Conditioning service in Hanumangarh, Sri Ganganagar & Jaipur. Certified Daikin, Godrej, Mitsubishi, O General dealer. 50+ expert technicians. #1 Rank in Hanumangarh.">
+  <meta name="keywords" content="Best AC service in Hanumangarh, HVAC experts in Jaipur, Daikin dealer Sri Ganganagar, AC repair, ducting, air conditioning installation">
+  <meta name="author" content="R.A.C. World & Care">
+  <meta name="robots" content="index, follow">
+  <title>R.A.C. World & Care | #1 HVAC & AC Experts in Hanumangarh</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #1a2a3a;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 1.25rem;
+      }
+    }
+
+    /* Frost Blue background */
+    .frost-bg {
+      background: linear-gradient(135deg, #E1F5FE 0%, #B3E5FC 100%);
+    }
+
+    .btn-primary {
+      background: #0284c7;
+      color: white;
+      border: none;
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      font-size: 1rem;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: #0369a1;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px -10px rgba(2, 132, 199, 0.3);
+    }
+
+    .section-title {
+      font-size: 2.3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #0c4a6e;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 1.8rem;
+      }
+    }
+
+    /* Animation classes */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease-out;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .fade-left {
+      opacity: 0;
+      transform: translateX(-40px);
+      transition: all 0.6s ease-out;
+    }
+
+    .fade-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .fade-right {
+      opacity: 0;
+      transform: translateX(40px);
+      transition: all 0.6s ease-out;
+    }
+
+    .fade-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .scale-in {
+      opacity: 0;
+      transform: scale(0.95);
+      transition: all 0.5s ease-out;
+    }
+
+    .scale-in.visible {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* Form styles */
+    .form-input, .form-textarea {
+      width: 100%;
+      padding: 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 20px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.3s;
+    }
+
+    .form-input:focus, .form-textarea:focus {
+      outline: none;
+      border-color: #0284c7;
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.1);
+    }
+
+    /* Loading spinner */
+    .spinner {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      border: 2px solid #fff;
+      border-top-color: transparent;
+      border-radius: 50%;
+      animation: spin 0.6s linear infinite;
+      margin-right: 8px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+<div id="app">
+  <!-- Hero Section -->
+  <section class="frost-bg" style="padding: 5rem 0 4rem;">
+    <div class="container">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2rem;">
+        <div class="fade-left" style="flex: 1;">
+          <span style="background: #0284c7; color: white; padding: 0.3rem 1rem; border-radius: 30px; font-size: 0.8rem; font-weight: 600; display: inline-block; margin-bottom: 1rem;">
+            #1 Ranked HVAC Experts
+          </span>
+          <h1 style="font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 800; color: #0c4a6e; line-height: 1.2; margin-bottom: 1.2rem;">
+            Best AC & Ducting Service <br> in Hanumangarh
+          </h1>
+          <p style="font-size: 1.2rem; color: #2c5368; margin-bottom: 1.5rem; max-width: 550px;">
+            50+ Expert Technicians | Top 5 in Jaipur | Certified Daikin, Godrej, Mitsubishi & O General Dealer
+          </p>
+          <a href="#query-form" class="btn-primary">Get Free Consultation →</a>
+        </div>
+        <div class="fade-right" style="flex: 1; text-align: center;">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&h=600&fit=crop" 
+               alt="Professional HVAC technician" 
+               style="border-radius: 30px; box-shadow: 0 25px 40px -12px rgba(0,0,0,0.2); width: 100%; max-width: 500px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section style="padding: 2rem 0; background: white; border-bottom: 1px solid #e2e8f0;">
+    <div class="container">
+      <p style="text-align: center; color: #475569; margin-bottom: 1rem; letter-spacing: 1px; font-weight: 500;">CERTIFIED PARTNERS</p>
+      <div class="scale-in" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem; align-items: center;">
+        <div style="background: #f8fcff; padding: 0.8rem 1.8rem; border-radius: 60px; font-weight: 700; font-size: 1.2rem; color: #075985; box-shadow: 0 5px 10px rgba(0,0,0,0.02); border: 1px solid #B3E5FC;">DAIKIN</div>
+        <div style="background: #f8fcff; padding: 0.8rem 1.8rem; border-radius: 60px; font-weight: 700; font-size: 1.2rem; color: #075985; box-shadow: 0 5px 10px rgba(0,0,0,0.02); border: 1px solid #B3E5FC;">GODREJ</div>
+        <div style="background: #f8fcff; padding: 0.8rem 1.8rem; border-radius: 60px; font-weight: 700; font-size: 1.2rem; color: #075985; box-shadow: 0 5px 10px rgba(0,0,0,0.02); border: 1px solid #B3E5FC;">MITSUBISHI</div>
+        <div style="background: #f8fcff; padding: 0.8rem 1.8rem; border-radius: 60px; font-weight: 700; font-size: 1.2rem; color: #075985; box-shadow: 0 5px 10px rgba(0,0,0,0.02); border: 1px solid #B3E5FC;">O GENERAL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section style="padding: 4rem 0; background: #F4FAFF;">
+    <div class="container">
+      <div class="fade-up" style="display: flex; flex-wrap: wrap; justify-content: space-around; gap: 2rem; text-align: center;">
+        <div style="flex: 1; min-width: 180px;">
+          <h3 style="font-size: 3rem; font-weight: 800; color: #0284c7; margin-bottom: 0.5rem;">50+</h3>
+          <p style="font-size: 1.1rem; font-weight: 500; color: #334155;">Expert Technicians</p>
+        </div>
+        <div style="flex: 1; min-width: 180px;">
+          <h3 style="font-size: 3rem; font-weight: 800; color: #0284c7; margin-bottom: 0.5rem;">1000+</h3>
+          <p style="font-size: 1.1rem; font-weight: 500; color: #334155;">Projects Completed</p>
+        </div>
+        <div style="flex: 1; min-width: 180px;">
+          <h3 style="font-size: 3rem; font-weight: 800; color: #0284c7; margin-bottom: 0.5rem;">#1</h3>
+          <p style="font-size: 1.1rem; font-weight: 500; color: #334155;">Rank in Hanumangarh & Sri Ganganagar</p>
+        </div>
+      </div>
+      <p class="scale-in" style="text-align: center; margin-top: 2.5rem; color: #0f172a; font-weight: 500;">⭐ Top 5 Rated HVAC Company in Jaipur ⭐</p>
+    </div>
+  </section>
+
+  <!-- Dynamic Query Form -->
+  <section id="query-form" style="padding: 5rem 0; background: white;">
+    <div class="container">
+      <div class="scale-in">
+        <h2 class="section-title">Request Service / Installation</h2>
+        <p style="text-align: center; margin-bottom: 2rem; color: #2c3e50;">Fill out form – we'll reach you within 1 hour</p>
+        
+        <div style="max-width: 800px; margin: 0 auto; background: #ffffff; box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1); border-radius: 32px; padding: 2rem; border: 1px solid #E1F5FE;">
+          <!-- Category Toggle -->
+          <div style="display: flex; gap: 1rem; margin-bottom: 2rem; background: #F1F9FE; border-radius: 60px; padding: 0.5rem;">
+            <button id="btnRepair" class="category-btn active" style="flex: 1; padding: 0.8rem; border-radius: 40px; border: none; font-weight: 600; background: #0284c7; color: white; cursor: pointer; transition: all 0.3s;">🔧 Service / Repair</button>
+            <button id="btnInstall" class="category-btn" style="flex: 1; padding: 0.8rem; border-radius: 40px; border: none; font-weight: 600; background: transparent; color: #1e293b; cursor: pointer; transition: all 0.3s;">🏠 New Installation</button>
+          </div>
+
+          <form id="queryForm" enctype="multipart/form-data">
+            <!-- Repair Fields -->
+            <div id="repairFields">
+              <label style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Issue Description *</label>
+              <textarea id="issueDesc" rows="4" class="form-textarea" placeholder="[Name], [Mobile No.] &  Describe AC problem, noise, cooling issue, ducting needs..." required></textarea>
+            </div>
+
+            <!-- Installation Fields (hidden by default) -->
+            <div id="installFields" style="display: none;">
+              <label style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Site Requirements / Room details *</label>
+              <textarea id="siteReq" rows="4" class="form-textarea" placeholder="Number of rooms, preferred AC capacity, ducting layout..."></textarea>
+            </div>
+
+            <!-- File Upload -->
+            <div style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
+              <label id="fileLabel" style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Upload Image/Video (optional)</label>
+              <input type="file" id="fileInput" accept="image/*,video/*,application/pdf" style="padding: 0.5rem 0; width: 100%;">
+              <p style="font-size: 0.8rem; color: #6c757d; margin-top: 5px;">Max 10MB, supports images, videos, drawings</p>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" id="submitBtn" class="btn-primary" style="width: 100%; padding: 1rem;">Send Request →</button>
+            <div id="formMessage" style="margin-top: 1rem; text-align: center; font-weight: 500;"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section style="padding: 4rem 0; background: #F8FCFE;">
+    <div class="container">
+      <div class="fade-up">
+        <h2 class="section-title">Our Office Location</h2>
+        <p style="text-align: center; margin-bottom: 2rem;">Durga Mandir Complex, Ganganagar Road, Hanumangarh, Rajasthan</p>
+        <div style="border-radius: 28px; overflow: hidden; box-shadow: 0 20px 30px -10px rgba(0,0,0,0.15);">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3468.870846100953!2d74.29080167607223!3d29.60744053914266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3916f495c52ed6f5%3A0xc7f2b2525758abfa!2sRAC%20WORLD%20AND%20CARE!5e0!3m2!1sen!2sin!4v1778390836918!5m2!1sen!2sin" 
+            width="100%" 
+            height="400" 
+            style="border: 0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="R.A.C. World & Care Map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background: #0c4a6e; color: white; padding: 2rem 0; margin-top: 1rem;">
+    <div class="container">
+      <div class="fade-up" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;">
+        <div>
+          <h3 style="margin-bottom: 0.5rem;">R.A.C. World & Care</h3>
+          <p>#1 HVAC & AC Experts | 24/7 Support</p>
+          <p>📞 +91-98765 43210 | ✉️ care@racworld.com</p>
+        </div>
+        <div>
+          <p>Certified Dealers: Daikin • Godrej • Mitsubishi • O General</p>
+          <p style="margin-top: 0.5rem; font-size: 0.8rem;">© 2025 All rights reserved. Hanumangarh, Rajasthan</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  // ========== SCROLL REVEAL ANIMATIONS ==========
+  const animatedElements = document.querySelectorAll('.fade-up, .fade-left, .fade-right, .scale-in');
+  
+  function checkVisibility() {
+    animatedElements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      const windowHeight = window.innerHeight;
+      if (rect.top < windowHeight - 100) {
+        el.classList.add('visible');
+      }
+    });
+  }
+  
+  window.addEventListener('scroll', checkVisibility);
+  window.addEventListener('load', checkVisibility);
+  checkVisibility();
+
+  // ========== FORM CATEGORY TOGGLE ==========
+  const btnRepair = document.getElementById('btnRepair');
+  const btnInstall = document.getElementById('btnInstall');
+  const repairFields = document.getElementById('repairFields');
+  const installFields = document.getElementById('installFields');
+  const fileLabel = document.getElementById('fileLabel');
+  
+  function setCategory(category) {
+    if (category === 'repair') {
+      repairFields.style.display = 'block';
+      installFields.style.display = 'none';
+      btnRepair.style.background = '#0284c7';
+      btnRepair.style.color = 'white';
+      btnInstall.style.background = 'transparent';
+      btnInstall.style.color = '#1e293b';
+      fileLabel.innerHTML = 'Upload Image/Video (optional)';
+      // Remove required from installation fields
+      document.getElementById('siteReq').required = false;
+      document.getElementById('issueDesc').required = true;
+    } else {
+      repairFields.style.display = 'none';
+      installFields.style.display = 'block';
+      btnInstall.style.background = '#0284c7';
+      btnInstall.style.color = 'white';
+      btnRepair.style.background = 'transparent';
+      btnRepair.style.color = '#1e293b';
+      fileLabel.innerHTML = 'Upload Map/Drawing / Site Video';
+      document.getElementById('issueDesc').required = false;
+      document.getElementById('siteReq').required = true;
+    }
+  }
+  
+  btnRepair.addEventListener('click', () => setCategory('repair'));
+  btnInstall.addEventListener('click', () => setCategory('install'));
+  
+  // ========== FORM SUBMISSION (using Web3Forms - FREE) ==========
+  // IMPORTANT: Get your FREE access key from https://web3forms.com
+  // Replace 'YOUR_ACCESS_KEY_HERE' with your actual key
+  const WEB3FORMS_KEY = '227639b2-be36-4f26-b5bb-530f3637c9d8'; // 👈 REPLACE THIS!
+  
+  const form = document.getElementById('queryForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const formMessage = document.getElementById('formMessage');
+  
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    // Check if access key is replaced
+    if (WEB3FORMS_KEY === 'YOUR_ACCESS_KEY_HERE') {
+      formMessage.innerHTML = '⚠️ Please get a free API key from web3forms.com and update the script. For now, form data is shown in console.';
+      formMessage.style.color = '#e67e22';
+      
+      // Still log to console so you can see it works
+      console.log('=== FORM SUBMISSION (DEMO MODE) ===');
+      const category = repairFields.style.display !== 'none' ? 'repair' : 'install';
+      const description = category === 'repair' ? document.getElementById('issueDesc').value : document.getElementById('siteReq').value;
+      const file = document.getElementById('fileInput').files[0];
+      console.log('Category:', category);
+      console.log('Description:', description);
+      if (file) console.log('File:', file.name, file.size, 'bytes');
+      console.log('To enable email sending, visit https://web3forms.com and get a free key');
+      formMessage.innerHTML = '✅ Demo: Your query was logged to console. Get a Web3Forms key to receive emails.';
+      formMessage.style.color = '#15803d';
+      setTimeout(() => {
+        formMessage.innerHTML = '';
+      }, 5000);
+      return;
+    }
+    
+    // Real submission to Web3Forms
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<span class="spinner"></span> Sending...';
+    formMessage.innerHTML = '';
+    
+    const category = repairFields.style.display !== 'none' ? 'repair' : 'install';
+    const description = category === 'repair' ? document.getElementById('issueDesc').value : document.getElementById('siteReq').value;
+    const fileInput = document.getElementById('fileInput');
+    const file = fileInput.files[0];
+    
+    const formData = new FormData();
+    formData.append('access_key', WEB3FORMS_KEY);
+    formData.append('subject', `New ${category === 'repair' ? 'Service/Repair' : 'Installation'} Query from RAC World & Care`);
+    formData.append('category', category === 'repair' ? 'Service/Repair' : 'New Installation');
+    formData.append('description', description);
+    if (file) formData.append('attachment', file);
+    
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+      const result = await response.json();
+      
+      if (result.success) {
+        formMessage.innerHTML = '✅ Query submitted successfully! Our expert will contact you soon.';
+        formMessage.style.color = '#15803d';
+        form.reset();
+        // Reset category to repair
+        setCategory('repair');
+      } else {
+        formMessage.innerHTML = '❌ Submission failed. Please try again or call us directly.';
+        formMessage.style.color = '#b91c1c';
+      }
+    } catch (err) {
+      console.error('Error:', err);
+      formMessage.innerHTML = '❌ Network error. Please check your connection.';
+      formMessage.style.color = '#b91c1c';
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = 'Send Request →';
+      setTimeout(() => {
+        if (formMessage.innerHTML.includes('✅') || formMessage.innerHTML.includes('❌')) {
+          setTimeout(() => {
+            if (formMessage.innerHTML.includes('✅')) formMessage.innerHTML = '';
+          }, 5000);
+        }
+      }, 1000);
+    }
+  });
+  
+  // Initialize with repair category
+  setCategory('repair');
+</script>
+
+</body>
+</html>
